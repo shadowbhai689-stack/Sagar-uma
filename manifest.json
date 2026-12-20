@@ -1,0 +1,12 @@
+
+{
+  "name": "Sagar-uma World",
+  "short_name": "Sagar-uma",
+  "description": "A 3D Battle Royale Survival Game",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
